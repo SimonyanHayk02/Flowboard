@@ -229,6 +229,12 @@ From the author's final polish prompt (its access-method line was still a placeh
 - Before pushing, every commit on `main` was scanned (counts only): the current files are clean, but older commits still held log exports from before the author's later redaction fixes (`.redact.local` matches in `docs: final`, plus the OS username, home paths and one non-allowlisted email in earlier commits).
 - Author's decision: publish **only the current files as a single commit**, not the history. So the commit hashes cited in this file (e.g. `93db964`, `3a63de1`, `9d40f21`) exist in the local repository and the submission's git history, not on GitHub. The released ZIP `dist/flowboard-9d40f21.zip` is unchanged; this note was added after it.
 
+### Screenshots regenerated for the new UI (2026-12-10 00:45:07 +0400)
+
+- At the author's request: the README screenshots still showed the pre-redesign UI. All five were regenerated with the same AI-written, read-only Playwright script (`scripts/screenshots.mjs`), plus a new `06-board-my-tasks.png` for the "My tasks" filter. Taken against a **freshly seeded** production build on :3100 (`scripts/e2e-server.mjs`), not the dev server, whose database held smoke-test leftovers. The server ran in its own process group and was stopped afterwards (nothing left on :3100).
+- First run: five shots saved, then the new filter step failed (its text wait matched two elements, strict mode). Fixed the selector; second run exit 0, all six saved (`ai/runs/2026-12-10T004440-screenshots-new-ui-2.txt`). The model did not view the images; the visual check is the author's.
+- README "Screenshots" section updated (new row, how and when the set was taken). Logs re-exported; the update was also published to GitHub.
+
 ## What AI did / what I did or checked manually / what was fixed after review
 
 ### AI (Claude Code)

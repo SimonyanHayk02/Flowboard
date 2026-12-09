@@ -1,0 +1,25 @@
+== build
+build ok
+server: ✓ Ready in 71ms
+== screenshots
+saved docs/screenshots/05-login.png (45086 bytes)
+saved docs/screenshots/01-board-desktop.png (97197 bytes)
+saved docs/screenshots/02-task-dialog.png (249879 bytes)
+node:internal/modules/run_main:105
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Error: strict mode violation: getByText(/matching/) resolved to 2 elements:
+    1) <p role="status" class="flex items-center gap-1.5 text-xs text-muted-foreground">…</p> aka getByText('4 matching · drag and drop is')
+    2) <div class="flex flex-1 items-center justify-center rounded-lg border-2 border-dashed border-slate-300/80 px-3 py-6 text-center text-xs text-slate-500">No matching tasks</div> aka getByText('No matching tasks')
+
+Call log:
+  - waiting for getByText(/matching/) to be visible
+
+    at [REDACTED: home dir]/Desktop/Flowboard/scripts/screenshots.mjs:76:38 {
+  log: [ '  - waiting for getByText(/matching/) to be visible' ]
+}
+
+Node.js v24.4.1
+screenshots exit=1
+exit=0

@@ -1,0 +1,12 @@
+== build
+build ok
+server: ✓ Ready in 70ms
+== screenshots
+saved docs/screenshots/05-login.png (45086 bytes)
+saved docs/screenshots/01-board-desktop.png (97506 bytes)
+saved docs/screenshots/02-task-dialog.png (251223 bytes)
+saved docs/screenshots/06-board-my-tasks.png (77464 bytes)
+saved docs/screenshots/03-board-mobile.png (115237 bytes)
+saved docs/screenshots/04-admin-users.png (73183 bytes)
+screenshots exit=0
+exit=0

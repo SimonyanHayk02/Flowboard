@@ -68,6 +68,14 @@ try {
     await dialog.getByTestId("comment-item").first().waitFor();
     await page.waitForLoadState("networkidle");
     await shot(page, "02-task-dialog.png");
+    await page.keyboard.press("Escape");
+    await dialog.waitFor({ state: "hidden" });
+
+    // 06 — "My tasks" filter (read-only: only toggles a client-side filter)
+    await page.getByTestId("filter-my-tasks").click();
+    await page.locator("p[role=status]").filter({ hasText: /[0-9]+ matching/ }).waitFor();
+    await page.waitForLoadState("networkidle");
+    await shot(page, "06-board-my-tasks.png");
     await ctx.close();
   }
 
