@@ -1,6 +1,6 @@
 # Token usage
 
-Generated 2026-12-09T20:45:14.329Z by `scripts/export-logs.mjs`.
+Generated 2026-12-09T20:46:09.419Z by `scripts/export-logs.mjs`.
 
 - **Token counts**: exact, summed from the `usage` field of each assistant message in the transcripts (one count per API message id; subagents included).
 - **Cost**: ⚠️ **ESTIMATE** — API-equivalent list price, not actual billing (work may run on a subscription).
@@ -12,10 +12,10 @@ Generated 2026-12-09T20:45:14.329Z by `scripts/export-logs.mjs`.
 
 | Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
 |---|---:|---:|---:|---:|---:|---:|
-| claude-opus-5-5 | 358 | 768 | 338,651 | 68,733,400 | 641,073 (44,343 / 596,730) | ~$25.52 |
+| claude-opus-5-5 | 362 | 778 | 341,338 | 69,741,794 | 643,828 (44,343 / 599,485) | ~$25.80 |
 | claude-haiku-5-5 | 10 | 22 | 8,434 | 120,378 | 36,824 (36,824 / 0) | ~$0.01 |
 | claude-sonnet-5-5 | 19 | 40 | 44,545 | 603,061 | 98,281 (98,281 / 0) | ~$0.75 |
-| **Total** | | | | | | **~$26.28** |
+| **Total** | | | | | | **~$26.56** |
 
 ## Per session / subagent
 
@@ -23,8 +23,8 @@ Generated 2026-12-09T20:45:14.329Z by `scripts/export-logs.mjs`.
 
 | Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
 |---|---:|---:|---:|---:|---:|---:|
-| claude-opus-5-5 | 310 | 668 | 260,127 | 63,513,577 | 473,794 (0 / 473,794) | ~$21.70 |
-| **Total** | | | | | | **~$21.70** |
+| claude-opus-5-5 | 314 | 678 | 262,814 | 64,521,971 | 476,549 (0 / 476,549) | ~$21.98 |
+| **Total** | | | | | | **~$21.98** |
 
 ### 8117d483-1586-4c25-9cbf-0f4b8314248c
 
@@ -72,5 +72,5 @@ Generated 2026-12-09T20:45:14.329Z by `scripts/export-logs.mjs`.
 
 | Session | Title | First | Last | Lines |
 |---|---|---|---|---:|
-| 647205fb-0a21-42a7-8c88-45c59b19f0f6 | Flowboard session 2 timed assignment | 2026-12-09T19:19:59.583Z | 2026-12-09T20:45:13.287Z | 3519 |
+| 647205fb-0a21-42a7-8c88-45c59b19f0f6 | Flowboard session 2 timed assignment | 2026-12-09T19:19:59.583Z | 2026-12-09T20:46:08.329Z | 3563 |
 | 8117d483-1586-4c25-9cbf-0f4b8314248c | Lanes project logging skeleton | 2026-12-09T18:58:24.501Z | 2026-12-09T19:18:34.422Z | 556 |

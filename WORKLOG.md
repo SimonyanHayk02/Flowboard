@@ -8,8 +8,8 @@ Timed test assignment, variant 1. Hard limit: 4 hours from start until the ZIP i
 |---|---|
 | Start | **2026-12-09 22:58:36 +04 (UTC+0400)** = 2026-12-09T18:58:36Z (from `date`, minute 0) |
 | Deadline (start + 4h) | 2026-12-10 02:58:36 +04 |
-| End | **2026-12-10 00:37:39 +04** (from `date`, immediately before the final `chore: release` commit) |
-| Total | **1 h 39 min 03 s** (22:58:36 → 00:37:39), 2 h 20 min before the hard deadline |
+| End | **2026-12-10 00:46:20 +04** (from `date`, immediately before the final `chore: release` commit) |
+| Total | **1 h 47 min 44 s** (22:58:36 → 00:46:20), 2 h 12 min before the hard deadline |
 
 ## Logging rules
 
@@ -116,7 +116,7 @@ Usage = **cumulative** main-session tokens at the end of the stage, computed by 
 | 6 | Documentation + log export | 23:52 | 23:58 | see commit "docs: final" | final export snapshot 23:57: est. ~$13.92 total (opus ~$13.16, sonnet ~$0.75, haiku ~$0.01), see Tokens section |
 | 7 | Release (incl. disk-full and stale-server incidents) | 23:58 | 00:14 | see commit "chore: release" | not re-measured (small; included in the next export only) |
 | 8 | Post-release UI redesign (branch `ui-redesign`, merged and re-released) | 00:17 | 00:30 | see commit "feat(ui): board redesign…" | in the token-usage export (`ai/token-usage.md`) |
-| 9 | Post-release polish (author review) | 00:34 | 00:37 | see the final commit "chore: release" (`git log -1`) | in the token-usage export (`ai/token-usage.md`) |
+| 9 | Post-release polish (author review) | 00:34 | 00:46 | see the final commit "chore: release" (`git log -1`) | in the token-usage export (`ai/token-usage.md`) |
 
 ### Stage 2 notes (foundation, 23:20–23:32)
 
@@ -234,6 +234,11 @@ From the author's final polish prompt (its access-method line was still a placeh
 - At the author's request: the README screenshots still showed the pre-redesign UI. All five were regenerated with the same AI-written, read-only Playwright script (`scripts/screenshots.mjs`), plus a new `06-board-my-tasks.png` for the "My tasks" filter. Taken against a **freshly seeded** production build on :3100 (`scripts/e2e-server.mjs`), not the dev server, whose database held smoke-test leftovers. The server ran in its own process group and was stopped afterwards (nothing left on :3100).
 - First run: five shots saved, then the new filter step failed (its text wait matched two elements, strict mode). Fixed the selector; second run exit 0, all six saved (`ai/runs/2026-12-10T004440-screenshots-new-ui-2.txt`). The model did not view the images; the visual check is the author's.
 - README "Screenshots" section updated (new row, how and when the set was taken). Logs re-exported; the update was also published to GitHub.
+
+### Re-release with the new screenshots (00:46)
+
+- At the author's request the ZIP was rebuilt so it contains the new screenshots (and the GitHub publication note). Logs re-exported first (28 session prompts + 33 advisory); `check-redaction.mjs` 0 matches, 0 home paths, 0 non-allowlisted emails. New `chore: release` commit; End/Total above now refer to it (stage 9 end moved to the same time).
+- Release check run once on that commit (`ai/runs/2026-12-10T0046-release-check-screenshots.txt`, created after the commit). Previous ZIP `flowboard-9d40f21.zip` deleted; only the new ZIP kept in `dist/`.
 
 ## What AI did / what I did or checked manually / what was fixed after review
 
