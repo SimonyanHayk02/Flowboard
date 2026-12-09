@@ -1,0 +1,57 @@
+# dependencies
+node_modules/
+
+# Next.js / build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# env files (keep the example)
+.env*
+!.env.example
+
+# test artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+.redact.local
+dist/
+
+# merged from create-next-app
+.pnp
+.pnp.*
+.yarn/*
+.vercel
+yarn-error.log*
+.pnpm-debug.log*
+AGENTS.md
+e2e.db*
+prisma/*.db*
+
+# personal Claude Code settings
+.claude/settings.local.json

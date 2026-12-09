@@ -1,0 +1,31 @@
+WARN: uncommitted changes are NOT in the ZIP
+ZIP: dist/flowboard-6b570d4.zip (2.5M, 283 files)
+== personal-data / secret search ==
+check-redaction: 4 patterns, 212 text files scanned under ../../../../var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard
+check-redaction: total matches = 0
+personal-data search: clean
+== quickstart (PORT=3999) ==
+GET /login -> 200
+
+> flowboard@0.1.0 quickstart
+> npm ci && node scripts/setup.mjs && next build && next start
+
+npm WARN deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+RESULT: login=200 personal_data_hits=0 (temp dir removed on exit)
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm/shared/lib/router/utils: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm/shared/lib/router: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm/shared/lib: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm/shared: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm/client/components: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm/client: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/esm: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/server: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist/compiled: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next/dist: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/next: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/lucide-react/dist: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules/lucide-react: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard/node_modules: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA/flowboard: Directory not empty
+rm: /var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RQ1ZRqRoWA: Directory not empty
+exit=0

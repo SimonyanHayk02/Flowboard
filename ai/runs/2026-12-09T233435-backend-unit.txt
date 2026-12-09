@@ -1,0 +1,11 @@
+
+ RUN  v3.2.7 [REDACTED: home dir]/Desktop/Flowboard
+
+ ✓ tests/unit/tasks.service.test.ts (9 tests) 95ms
+ ✓ tests/unit/users.service.test.ts (5 tests) 138ms
+
+ Test Files  2 passed (2)
+      Tests  14 passed (14)
+   Start at  23:34:36
+   Duration  1.54s (transform 45ms, setup 0ms, collect 93ms, tests 233ms, environment 0ms, prepare 49ms)
+

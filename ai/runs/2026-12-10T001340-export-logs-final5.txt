@@ -1,0 +1,12 @@
+Advisory transcript: kept 395 of 858 entries (at/after --since; earlier entries and entries without a timestamp dropped)
+Source: [REDACTED: home dir]/.claude/projects/-Users-[REDACTED: username]-Desktop-Flowboard
+Main sessions: 2, subagent transcripts: 5
+User prompts extracted: 17
+  claude-opus-5-5: msgs=250 in=530 out=245170 cacheRead=49428633 cacheCreate=494595
+  claude-haiku-5-5: msgs=10 in=22 out=8434 cacheRead=120378 cacheCreate=36824
+  claude-sonnet-5-5: msgs=19 in=40 out=44545 cacheRead=603061 cacheCreate=98281
+Advisory prompts since 2026-12-09T22:58:36+04:00: 27
+Subagent runs: 5
+Redactions: {"home dir":4964,"username":567,"email":152,"name":176,"API key":3,"phone":36}
+Wrote PROMPTS.md, ai/token-usage.md, ai/subagents.md, ai/sessions/
+exit=0

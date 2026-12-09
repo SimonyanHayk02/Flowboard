@@ -1,0 +1,21 @@
+home path: ai/runs/2026-12-09T225958_export-logs-test.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T231311_export-logs-test2.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T231747-usage-gate1.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T232214-install.txt x2 e.g. (match)
+home path: ai/runs/2026-12-09T232256-install-dev.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T232306-install-clean.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T232327-install-all.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T232339-install-npm10.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T232954-unit.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T233435-backend-unit.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T233610-frontend-lint.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T233610-frontend-lint2.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T233707-unit.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T233811-e2e.txt x3 e.g. (match)
+home path: ai/runs/2026-12-09T234829-qa-unit.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T234834-qa-e2e.txt x1 e.g. (match)
+home path: ai/runs/2026-12-09T235055-lint.txt x9 e.g. (match)
+home path: ai/runs/2026-12-09T235055-unit.txt x1 e.g. (match)
+non-test email: tests/unit/users.service.test.ts x1 e.g. [REDACTED: fake test email]
+files scanned: 178, hits: 30
+post-fix 23:53:52: home path replaced with [REDACTED: home dir] in ai/runs/*.txt; remaining files with it: 0. [REDACTED: fake test email] in tests/unit/users.service.test.ts is a fake test address (kept).

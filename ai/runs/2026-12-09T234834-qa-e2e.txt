@@ -1,0 +1,99 @@
+
+> flowboard@0.1.0 test:e2e
+> playwright install chromium && next build && playwright test
+
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env
+✓ Running next.config.ts took 143ms
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead.
+
+  To migrate automatically, run:
+  npx @next/codemod@canary middleware-to-proxy .
+
+  Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 812ms
+  Running TypeScript ...
+  Finished TypeScript in 1304ms ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/13) ...
+  Generating static pages using 7 workers (3/13) 
+  Generating static pages using 7 workers (6/13) 
+  Generating static pages using 7 workers (9/13) 
+✓ Generating static pages using 7 workers (13/13) in 78ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /admin
+├ ƒ /api/admin/users
+├ ƒ /api/admin/users/[id]
+├ ƒ /api/auth/login
+├ ƒ /api/auth/logout
+├ ƒ /api/auth/me
+├ ƒ /api/tasks
+├ ƒ /api/tasks/[id]
+├ ƒ /api/tasks/[id]/archive
+├ ƒ /api/tasks/[id]/comments
+├ ƒ /api/tasks/[id]/move
+├ ƒ /api/tasks/[id]/restore
+├ ƒ /api/users
+├ ƒ /board
+└ ƒ /login
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+[WebServer] Environment variables loaded from .env
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › tests/e2e/admin.spec.ts:12:1 › admin promotes a member who can then open /admin (5.5s)
+  ✓  2 [chromium] › tests/e2e/admin.spec.ts:29:1 › admin deactivates a user and that user cannot log in (5.2s)
+  ✘  3 [chromium] › tests/e2e/member.spec.ts:4:1 › member creates, assigns, moves, comments and archives a task (5.6s)
+
+
+  1) [chromium] › tests/e2e/member.spec.ts:4:1 › member creates, assigns, moves, comments and archives a task 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator: getByTestId('task-dialog').getByTestId('task-status-select')
+    Expected: "IN_PROGRESS"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveValue" getByTestId('task-dialog').getByTestId('task-status-select') with timeout 5000ms
+      - waiting for getByTestId('task-dialog').getByTestId('task-status-select')
+        - locator resolved to <select id="task-status" data-testid="task-status-select" class="h-8 w-full rounded-lg border border-input bg-background px-2 text-sm outline-none focus-visible:ring-3 focus-visible:ring-ring/50">…</select>
+        - unexpected value "BACKLOG"
+
+
+      26 |   // Move to IN_PROGRESS via the Status select
+      27 |   await dialog.getByTestId("task-status-select").selectOption("IN_PROGRESS");
+    > 28 |   await expect(dialog.getByTestId("task-status-select")).toHaveValue("IN_PROGRESS");
+         |                                                          ^
+      29 |
+      30 |   // Close and verify placement
+      31 |   await page.keyboard.press("Escape");
+        at [REDACTED: home dir]/Desktop/Flowboard/tests/e2e/member.spec.ts:28:58
+
+    Error Context: test-results/member-member-creates-assi-d5a27-omments-and-archives-a-task-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/member-member-creates-assi-d5a27-omments-and-archives-a-task-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/member-member-creates-assi-d5a27-omments-and-archives-a-task-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests/e2e/member.spec.ts:4:1 › member creates, assigns, moves, comments and archives a task 
+  2 passed (18.9s)
+exit=1

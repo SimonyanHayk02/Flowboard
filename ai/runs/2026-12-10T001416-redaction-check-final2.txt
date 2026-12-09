@@ -1,0 +1,3 @@
+check-redaction: 9 patterns, 226 text files scanned under .
+check-redaction: total matches = 0
+exit=0

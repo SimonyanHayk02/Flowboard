@@ -1,0 +1,32 @@
+setup: local env file already exists, keeping it
+setup: npx prisma generate
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (v6.19.3) to ./node_modules/@prisma/client in 89ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Need your database queries to be 1000x faster? Accelerate offers you that and more: https://pris.ly/tip-2-accelerate
+
+setup: npx prisma migrate deploy
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "dev.db" at "file:./dev.db"
+
+SQLite database dev.db created at file:./dev.db
+
+1 migration found in prisma/migrations
+
+Applying migration `20261209192546_init`
+
+The following migration(s) have been applied:
+
+migrations/
+  └─ 20261209192546_init/
+    └─ migration.sql
+      
+All migrations have been successfully applied.
+setup: npx tsx prisma/seed.ts
+Seed done: 4 users, 12 tasks, 4 comments
+setup: done

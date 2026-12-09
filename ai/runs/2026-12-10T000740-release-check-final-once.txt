@@ -1,0 +1,27 @@
+WARN: uncommitted changes are NOT in the ZIP
+ZIP: dist/flowboard-ac1a6b5.zip (2.5M, 284 files)
+== personal-data / secret search ==
+check-redaction: 4 patterns, 213 text files scanned under ../../../../var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.RHzWiYlVlW/flowboard
+check-redaction: total matches = 0
+personal-data search: clean
+== quickstart (PORT=3999) ==
+own server ready line: ✓ Ready in 75ms
+GET /login (own server) -> 200
+├ ƒ /api/users
+├ ƒ /board
+└ ƒ /login
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+▲ Next.js 16.5.1
+- Local:         http://localhost:3999
+- Network:       http://192.168.15.244:3999
+✓ Ready in 75ms
+✓ Running next.config.ts took 18ms
+RESULT: login=200 ready=yes personal_data_hits=0 (process group stopped and temp dir removed on exit)
+scripts/release-check.sh: line 21: 59287 Terminated: 15          PORT=$PORT npm run quickstart > "$TMP/quickstart.log" 2>&1
+exit=0

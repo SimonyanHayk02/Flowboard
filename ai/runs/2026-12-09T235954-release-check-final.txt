@@ -1,0 +1,18 @@
+WARN: uncommitted changes are NOT in the ZIP
+ZIP: dist/flowboard-16700e2.zip (2.5M, 280 files)
+== personal-data / secret search ==
+HIT [home path]:
+./ai/runs/2026-12-09T235931-unit-users.txt
+HIT [email outside allowlist]:
+[REDACTED: fake test email]
+check-redaction: 4 patterns, 209 text files scanned under ../../../../var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.vVXeIcfGgg/flowboard
+check-redaction: total matches = 0
+== quickstart (PORT=3999) ==
+GET /login -> 200
+
+> flowboard@0.1.0 quickstart
+> npm ci && node scripts/setup.mjs && next build && next start
+
+npm WARN deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+RESULT: login=200 personal_data_hits=1 tmp=/var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.vVXeIcfGgg
+exit=1

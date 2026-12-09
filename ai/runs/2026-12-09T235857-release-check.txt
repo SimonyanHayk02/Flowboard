@@ -1,0 +1,26 @@
+WARN: uncommitted changes are NOT in the ZIP
+ZIP: dist/flowboard-0ebc429.zip (2.5M, 278 files)
+== personal-data / secret search ==
+HIT [email outside allowlist]:
+[REDACTED: fake test email]
+check-redaction: 4 patterns, 207 text files scanned under ../../../../var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.BnSJLj9V2N/flowboard
+check-redaction: total matches = 0
+== quickstart (PORT=3999) ==
+GET /login -> 200
+├ ƒ /api/users
+├ ƒ /board
+└ ƒ /login
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+▲ Next.js 16.5.1
+- Local:         http://localhost:3999
+- Network:       http://192.168.15.244:3999
+✓ Ready in 71ms
+✓ Running next.config.ts took 17ms
+RESULT: login=200 personal_data_hits=1 tmp=/var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.BnSJLj9V2N
+exit=1

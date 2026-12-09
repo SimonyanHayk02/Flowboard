@@ -1,0 +1,24 @@
+--- GET /login
+200
+--- GET /board no cookie
+307 http://localhost:3000/login
+--- login wrong pw
+{"error":{"code":"INVALID_CREDENTIALS","message":"Invalid email or password"}} 401
+--- login inactive
+{"error":{"code":"INVALID_CREDENTIALS","message":"Invalid email or password"}} 401
+--- login text/plain
+{"error":{"code":"INVALID_CONTENT_TYPE","message":"Content-Type must be application/json"}} 400
+--- login cross-origin
+{"error":{"code":"FORBIDDEN_ORIGIN","message":"Cross-origin request rejected"}} 403
+--- login admin
+{"data":{"id":"cmxgiw0dn0000dph556sub1pg","email":"admin@flowboard.test","name":"Alex Admin","role":"ADMIN"}} 200
+--- cookie attrs
+#HttpOnly_localhost FALSE / FALSE 1797449434 fb_session
+--- me
+{"data":{"id":"cmxgiw0dn0000dph556sub1pg","email":"admin@flowboard.test","name":"Alex Admin","role":"ADMIN"}} 200
+--- board with cookie
+200
+--- logout
+204
+--- me after logout
+{"error":{"code":"UNAUTHORIZED","message":"Authentication required"}} 401

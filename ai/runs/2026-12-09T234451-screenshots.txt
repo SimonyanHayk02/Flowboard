@@ -1,0 +1,11 @@
+
+> flowboard@0.1.0 screenshots
+> node scripts/screenshots.mjs
+
+saved docs/screenshots/05-login.png (29478 bytes)
+saved docs/screenshots/01-board-desktop.png (63445 bytes)
+saved docs/screenshots/02-task-dialog.png (121424 bytes)
+saved docs/screenshots/03-board-mobile.png (66072 bytes)
+saved docs/screenshots/04-admin-users.png (52868 bytes)
+exit=0
+personal-data check 23:45:20: users=4 non-test=0 names=Alex Admin, Mila Designer, Tom Developer, Olga Former

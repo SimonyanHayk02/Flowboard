@@ -1,0 +1,69 @@
+Source: [REDACTED: home dir]/.claude/projects/-Users-[REDACTED: username]-Desktop-Flowboard
+Main sessions: 2, subagent transcripts: 3
+User prompts extracted: 5
+  claude-opus-5-5: msgs=117 in=244 out=143910 cacheRead=15983410 cacheCreate=272054
+  claude-haiku-5-5: msgs=7 in=16 out=6880 cacheRead=99752 cacheCreate=23618
+  claude-sonnet-5-5: msgs=19 in=40 out=44545 cacheRead=603061 cacheCreate=98281
+Subagent runs: 3
+Redactions: {"home dir":2422,"username":216,"email":9,"API key":3}
+Wrote PROMPTS.md, ai/token-usage.md, ai/subagents.md, ai/sessions/
+# Token usage
+
+Generated 2026-12-09T19:38:56.054Z by `scripts/export-logs.mjs`.
+
+- **Token counts**: exact, summed from the `usage` field of each assistant message in the transcripts (one count per API message id; subagents included).
+- **Cost**: ⚠️ **ESTIMATE** — API-equivalent list price, not actual billing (work may run on a subscription).
+- **Pricing source**: TODO — fill `PRICING` in `scripts/export-logs.mjs` (source URL + access date) and re-run.
+
+## All sessions
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-opus-5-5 | 117 | 244 | 143,910 | 15,983,410 | 272,054 (0 / 272,054) | TODO (no price) |
+| claude-haiku-5-5 | 7 | 16 | 6,880 | 99,752 | 23,618 (23,618 / 0) | TODO (no price) |
+| claude-sonnet-5-5 | 19 | 40 | 44,545 | 603,061 | 98,281 (98,281 / 0) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+## Per session / subagent
+
+### 647205fb-0a21-42a7-8c88-45c59b19f0f6
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-opus-5-5 | 76 | 158 | 75,467 | 10,921,449 | 149,118 (0 / 149,118) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+### 8117d483-1586-4c25-9cbf-0f4b8314248c
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-opus-5-5 | 41 | 86 | 68,443 | 5,061,961 | 122,936 (0 / 122,936) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+### 647205fb-0a21-42a7-8c88-45c59b19f0f6 › agent-a7dde4b82a598545c
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-haiku-5-5 | 7 | 16 | 6,880 | 99,752 | 23,618 (23,618 / 0) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+### 647205fb-0a21-42a7-8c88-45c59b19f0f6 › agent-aa7cadb89d22ba0f6
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-sonnet-5-5 | 14 | 30 | 30,145 | 503,731 | 56,154 (56,154 / 0) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+### 647205fb-0a21-42a7-8c88-45c59b19f0f6 › agent-ab72522bf70481e1b
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-sonnet-5-5 | 5 | 10 | 14,400 | 99,330 | 42,127 (42,127 / 0) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+## Sessions
+
+| Session | Title | First | Last | Lines |
+|---|---|---|---|---:|
+| 647205fb-0a21-42a7-8c88-45c59b19f0f6 | Flowboard session 2 timed assignment | 2026-12-09T19:19:59.583Z | 2026-12-09T19:38:55.528Z | 872 |
+| 8117d483-1586-4c25-9cbf-0f4b8314248c | Lanes project logging skeleton | 2026-12-09T18:58:24.501Z | 2026-12-09T19:18:34.422Z | 556 |

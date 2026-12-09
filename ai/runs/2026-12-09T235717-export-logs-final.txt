@@ -1,0 +1,2 @@
+SyntaxError: Invalid regular expression from .redact.local (pattern used the unsupported (?i) prefix) [REDACTED: personal data — the error message echoed a .redact.local pattern; removed]
+exit=1

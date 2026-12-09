@@ -1,0 +1,7 @@
+Source: [REDACTED: home dir]/.claude/projects/-Users-[REDACTED: username]-Desktop-Flowboard
+Main sessions: 1, subagent transcripts: 0
+User prompts extracted: 3
+  claude-opus-5-5: msgs=17 in=38 out=33050 cacheRead=1469289 cacheCreate=76542
+Subagent runs: 0
+Redactions: {"home dir":195,"username":59,"email":3}
+Wrote PROMPTS.md, ai/token-usage.md, ai/subagents.md, ai/sessions/

@@ -1,0 +1,44 @@
+Source: [REDACTED: home dir]/.claude/projects/-Users-[REDACTED: username]-Desktop-Flowboard
+Main sessions: 2, subagent transcripts: 0
+User prompts extracted: 5
+  claude-opus-5-5: msgs=83 in=170 out=122336 cacheRead=9794214 cacheCreate=227896
+Subagent runs: 0
+Redactions: {"home dir":1411,"username":165,"email":6,"API key":3}
+Wrote PROMPTS.md, ai/token-usage.md, ai/subagents.md, ai/sessions/
+# Token usage
+
+Generated 2026-12-09T19:32:10.235Z by `scripts/export-logs.mjs`.
+
+- **Token counts**: exact, summed from the `usage` field of each assistant message in the transcripts (one count per API message id; subagents included).
+- **Cost**: ⚠️ **ESTIMATE** — API-equivalent list price, not actual billing (work may run on a subscription).
+- **Pricing source**: TODO — fill `PRICING` in `scripts/export-logs.mjs` (source URL + access date) and re-run.
+
+## All sessions
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-opus-5-5 | 83 | 170 | 122,336 | 9,794,214 | 227,896 (0 / 227,896) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+## Per session / subagent
+
+### 647205fb-0a21-42a7-8c88-45c59b19f0f6
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-opus-5-5 | 42 | 84 | 53,893 | 4,732,253 | 104,960 (0 / 104,960) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+### 8117d483-1586-4c25-9cbf-0f4b8314248c
+
+| Model | Msgs | Input | Output | Cache read | Cache creation (5m / 1h) | Est. cost (USD) |
+|---|---:|---:|---:|---:|---:|---:|
+| claude-opus-5-5 | 41 | 86 | 68,443 | 5,061,961 | 122,936 (0 / 122,936) | TODO (no price) |
+| **Total** | | | | | | incomplete — prices TODO |
+
+## Sessions
+
+| Session | Title | First | Last | Lines |
+|---|---|---|---|---:|
+| 647205fb-0a21-42a7-8c88-45c59b19f0f6 | Flowboard session 2 timed assignment | 2026-12-09T19:19:59.583Z | 2026-12-09T19:32:09.688Z | 479 |
+| 8117d483-1586-4c25-9cbf-0f4b8314248c | Lanes project logging skeleton | 2026-12-09T18:58:24.501Z | 2026-12-09T19:18:34.422Z | 556 |

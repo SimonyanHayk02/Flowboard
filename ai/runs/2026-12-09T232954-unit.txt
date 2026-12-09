@@ -1,0 +1,15 @@
+
+> flowboard@0.1.0 test:unit
+> vitest run
+
+
+ RUN  v3.2.7 [REDACTED: home dir]/Desktop/Flowboard
+
+ ✓ tests/unit/auth.service.test.ts (2 tests) 141ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  23:29:59
+   Duration  1.59s (transform 35ms, setup 0ms, collect 367ms, tests 141ms, environment 0ms, prepare 28ms)
+
+exit=0

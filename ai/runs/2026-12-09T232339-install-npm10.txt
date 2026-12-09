@@ -1,0 +1,2 @@
+npm error Cannot read properties of null (reading 'edgesOut')
+npm error A complete log of this run can be found in: [REDACTED: home dir]/.npm/_logs/2026-12-09T19_23_48_410Z-debug-0.log

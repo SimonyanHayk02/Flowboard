@@ -1,0 +1,15 @@
+WARN: uncommitted changes are NOT in the ZIP
+ZIP: dist/flowboard-0ab8f4d.zip (2.5M, 281 files)
+== personal-data / secret search ==
+HIT [email outside allowlist]:
+[REDACTED: fake test email]
+check-redaction: 4 patterns, 210 text files scanned under ../../../../var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.Z9vOYYNmAx/flowboard
+check-redaction: total matches = 0
+== quickstart (PORT=3999) ==
+GET /login -> 200
+
+> flowboard@0.1.0 quickstart
+> npm ci && node scripts/setup.mjs && next build && next start
+
+RESULT: login=200 personal_data_hits=1 tmp=/var/folders/ll/fk9v07210_b02fs9qqw6fphw0000gn/T/tmp.Z9vOYYNmAx
+exit=1
